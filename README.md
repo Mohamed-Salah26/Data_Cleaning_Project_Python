@@ -1,10 +1,10 @@
-# 🧹 Customer Call List — Data Cleaning Project (Python)
+# Customer Call List — Data Cleaning Project (Python)
 
 A data cleaning project using **Python (pandas)** to clean and prepare a raw customer call list dataset for analysis. The script handles duplicates, inconsistent formatting, missing values, and unnecessary columns — producing a clean, ready-to-use dataset.
 
 ---
 
-## 📁 Files
+## Files
 
 | File | Description |
 |------|-------------|
@@ -13,7 +13,7 @@ A data cleaning project using **Python (pandas)** to clean and prepare a raw cus
 
 ---
 
-## 🔧 Cleaning Steps Applied
+## Cleaning Steps Applied
 
 ### 1. Remove Duplicates
 ```python
@@ -73,7 +73,7 @@ dfe = dfe.reset_index(drop=True)
 
 ---
 
-## 🛠️ Tools & Libraries
+## Tools & Libraries
 
 | Tool | Purpose |
 |------|---------|
@@ -83,7 +83,7 @@ dfe = dfe.reset_index(drop=True)
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 ```bash
 pip install pandas openpyxl
@@ -91,7 +91,7 @@ pip install pandas openpyxl
 
 ---
 
-## 💡 Key Concepts Used
+## Key Concepts Used
 
 - `drop_duplicates()` — remove repeated rows
 - `str.strip()` / `str.replace()` — string cleaning
@@ -101,3 +101,6 @@ pip install pandas openpyxl
 - `fillna()` / `replace()` — handling nulls
 - Boolean filtering — row-level filtering
 - `reset_index()` — reindexing after filtering
+
+## Author: Mohamed Salah
+This project is part of my portfolio, showcasing the Python & Pandas skills essential for data analyst roles. If you have any questions, feedback, or would like to collaborate, feel free to get in touch!
